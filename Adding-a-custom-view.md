@@ -7,7 +7,7 @@
     android:layout_height="match_parent">
     <TextView
         android:id="@+id/custom_text_view"
-        android:text="This is a simple demonstration on how to add custom views to the MaterialStyledDialog"
+        android:text="This is a simple demonstration on how to add custom views to a BottomDialog"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content" />
     <Button
