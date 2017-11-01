@@ -31,7 +31,7 @@ Button dismissButton = (Button) customView.findViewById(R.id.custom_button);
 
 ### 3. Add the custom view to the dialog
 ```Java
-new BottomDialog(this)
+new BottomDialog.Builder(this)
         .setTitle("Awesome!")
         .setContent("What can we improve? Your feedback is always welcome.")
         .setCustomView(customView)
